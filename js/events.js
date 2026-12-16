@@ -16,7 +16,7 @@ const parseCSVLine = line => {
     return values;
 };
 
-const parseCSV = text => {
+export const parseCSV = text => {
     const [header, ...lines] = text.trim().split(/\r?\n/).map(parseCSVLine);
     return lines.map(line => Object.fromEntries(header.map((key, i) => [key, line[i] ?? ''])));
 };
@@ -98,7 +98,7 @@ export const eventSchema = (e, description) => ({
     ],
     organizer: { '@type': 'Organization', name: 'JUG Colonia' },
     ...(description ? { description } : {}),
-    ...(e.speaker && e.speaker.toLowerCase() !== 'tba'
+    ...(e.speaker && !/^tb[ad]$/i.test(e.speaker)
         ? { performer: { '@type': 'Person', name: e.speaker } }
         : {}),
 });
