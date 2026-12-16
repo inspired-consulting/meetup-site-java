@@ -152,17 +152,33 @@ BEGIN:VEVENT
 UID:jug-2027-01@jug-colonia.de
 DTSTART;TZID=Europe/Berlin:20270128T180000
 DTEND;TZID=Europe/Berlin:20270128T193000
-SUMMARY:JUG Colonia 2027/01
+SUMMARY:Thilo Schnelle: How Do You Build One Java App for Very Different Cu
+ stomers?
 LOCATION:Buttermarkt 24\, 50667 Köln & online via Zoom
 URL:https://luma.com/java-meetup-cologne
-DESCRIPTION:Speaker: TBD\n\nTitel: TBD\n\nAbstract: TBD\n\nHope to see you 
- online or onsite!\n\nSubscribe to our Luma calendar: https://luma.com/java
- -meetup-cologne
+DESCRIPTION:Speaker: Thilo Schnelle\n\nTitel: How Do You Build One Java App
+  for Very Different Customers?\n\nAbstract: Besides being a Senior Softwar
+ e Engineer at Inspired Consulting\, Thilo Schnelle knows almost as much ab
+ out apples as he knows about Java\, as he is the keeper of his own orchard
+ .\n\nShips and other large industrial machines or facilities come with tho
+ usands of devices and cables\, and data about them can be scattered across
+  Excel files\, mailboxes\, … and specialist systems. No two customers wo
+ rk alike\, so how do you build one foundation that adapts to each of them?
+ \n\nThilo takes us inside Squid Data Hub\, Inspired Engineering’s platfo
+ rm for bringing it all together!\n\n- Look at a Java 21 and Spring Boot ap
+ plication that runs on PostgreSQL and Microsoft SQL Server. Learn about so
+ me surprises we discovered along the way.\n- Explore a metamodel in Java t
+ hat adds customer-specific fields through configuration and avoids code du
+ plication as well as switch-case spaghetti code\n- See how hexagonal archi
+ tecture keeps business logic apart from web and persistence code\n\nHope t
+ o see you online or onsite:\nONLINE: https://luma.com/wp6ffmd4\nONSITE: ht
+ tps://luma.com/kgve6e7s\n\nSubscribe to our Luma calendar: https://luma.co
+ m/java-meetup-cologne
 STATUS:CONFIRMED
 CLASS:PUBLIC
-DTSTAMP:20261216T143758Z
-LAST-MODIFIED:20261216T143758Z
-SEQUENCE:0
+DTSTAMP:20261216T152359Z
+LAST-MODIFIED:20261216T152359Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:jug-2027-02@jug-colonia.de
