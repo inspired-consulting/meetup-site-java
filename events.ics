@@ -1,0 +1,215 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JUG Colonia//Meetups//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JUG Colonia
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:jug-2025-01@jug-colonia.de
+DTSTART;TZID=Europe/Berlin:20250818T180000
+DTEND;TZID=Europe/Berlin:20250818T200000
+SUMMARY:Christian Baer: What's in it for me? Java from version 8 to 21.
+LOCATION:Buttermarkt 24\, 50667 Köln & online via Zoom
+URL:https://luma.com/java-meetup-cologne
+DESCRIPTION:Speaker: Christian Baer\n\nTitel: What's in it for me? Java fro
+ m version 8 to 21.\n\nAbstract: Our speaker\, Christian Baer\, is a karate
+ ka and a Software Engineer at Inspired Consulting.\n\nDoes your codebase s
+ till think it’s 2014?\nIn his talk\, Christian takes you on a round trip
+  from Java 8 to 21 and shows the features from recent Java updates that ma
+ ke everyday code shorter\, safer\, and more fun to write.\n\nWhether you w
+ ant to share your favorite Java tip\, ask burning questions\, or enjoy the
+  nerdy vibes\, you’ll feel right at home with us.\n\nHope to see you onl
+ ine or onsite:\nONLINE: https://luma.com/kafyul9m\nONSITE: https://luma.co
+ m/wvi2c3of\n\nSubscribe to our Luma calendar: https://luma.com/java-meetup
+ -cologne
+STATUS:CONFIRMED
+CLASS:PUBLIC
+DTSTAMP:20261216T143758Z
+LAST-MODIFIED:20261216T143758Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:jug-2025-02@jug-colonia.de
+DTSTART;TZID=Europe/Berlin:20251120T180000
+DTEND;TZID=Europe/Berlin:20251120T200000
+SUMMARY:Christian Stein: Insights into JUnit
+LOCATION:Buttermarkt 24\, 50667 Köln & online via Zoom
+URL:https://luma.com/java-meetup-cologne
+DESCRIPTION:Speaker: Christian Stein\n\nTitel: Insights into JUnit\n\nAbstr
+ act: Our speaker\, Christian Stein\, is a long-time core committer and mai
+ ntainer of JUnit and was an initiator of the JUnit Lambda crowdfunding cam
+ paign that led to JUnit 5.\n\nBy day\, he works on language tools in Oracl
+ e’s Java Platform Group\, and he blogs about all things Java at https://
+ sormuras.github.io.\n\nExpect a view of the framework from someone who has
+  helped build it.\n\nWhether you want to share your favorite Java tip\, as
+ k burning questions\, or enjoy the nerdy vibes\, you’ll feel right at ho
+ me with us.\n\nHope to see you online or onsite:\nONLINE: https://luma.com
+ /k66osg4i\nONSITE: https://luma.com/5zl6o6p2\n\nSubscribe to our Luma cale
+ ndar: https://luma.com/java-meetup-cologne
+STATUS:CONFIRMED
+CLASS:PUBLIC
+DTSTAMP:20261216T143758Z
+LAST-MODIFIED:20261216T143758Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:jug-2026-01@jug-colonia.de
+DTSTART;TZID=Europe/Berlin:20260219T180000
+DTEND;TZID=Europe/Berlin:20260219T200000
+SUMMARY:Matthias Bünger: All you need to know about Maven 4!
+LOCATION:Buttermarkt 24\, 50667 Köln & online via Zoom
+URL:https://luma.com/java-meetup-cologne
+DESCRIPTION:Speaker: Matthias Bünger\n\nTitel: All you need to know about 
+ Maven 4!\n\nAbstract: We’re excited to kick off our first Java Meetup of
+  the year with a real highlight: Maven 4!\n\nMaven has been with us for ov
+ er 20 years and now the next big step is just around the corner.\n\nMatthi
+ as Bünger is a Maven committer and maintainer of the JUnit extension libr
+ ary JUnit Pioneer.\n\nIn his talk he speaks about the motivation and chall
+ enges the team had while developing Maven 4 and\, of course\, about its ne
+ w features and improvements.\n\nMatthias loves Java\, Jakarta EE\, testing
+  and documentation.\n\nHope to see you online or onsite:\nONLINE: https://
+ luma.com/rvty569j\nONSITE: https://luma.com/i3z8uc34\n\nSubscribe to our L
+ uma calendar: https://luma.com/java-meetup-cologne
+STATUS:CONFIRMED
+CLASS:PUBLIC
+DTSTAMP:20261216T143758Z
+LAST-MODIFIED:20261216T143758Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:jug-2026-02@jug-colonia.de
+DTSTART;TZID=Europe/Berlin:20260820T180000
+DTEND;TZID=Europe/Berlin:20260820T200000
+SUMMARY:Michael Bauer: Types are for declaring variables\, right?
+LOCATION:Buttermarkt 24\, 50667 Köln & online via Zoom
+URL:https://luma.com/java-meetup-cologne
+DESCRIPTION:Speaker: Michael Bauer\n\nTitel: Types are for declaring variab
+ les\, right?\n\nAbstract: Michael Bauer\, a software architect and softwar
+ e engineer with 15+ years of experience\, takes us on a journey through ty
+ pe-systems from their origins in mathematics & philosophy to the cutting e
+ dge of programming languages today and beyond\, showing us why their usefu
+ lness extends far above variable declarations.\n\n- Chart the deep connect
+ ions between logic\, math\, and software\n- Build increasingly expressive 
+ abstractions\n- Turn bookkeeping into powerful proofs about your code\n- P
+ rovide high-value signals for both humans and AI\n- Write less code and fe
+ wer tests with better guarantees\n\nHope to see you online or onsite:\nONL
+ INE: https://luma.com/fxce41lc\nONSITE: https://luma.com/mxe65twc\n\nSubsc
+ ribe to our Luma calendar: https://luma.com/java-meetup-cologne
+STATUS:CONFIRMED
+CLASS:PUBLIC
+DTSTAMP:20261216T143758Z
+LAST-MODIFIED:20261216T143758Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:jug-2026-03@jug-colonia.de
+DTSTART;TZID=Europe/Berlin:20261119T180000
+DTEND;TZID=Europe/Berlin:20261119T200000
+SUMMARY:Felix Dorner: Intro to Clojure: Exploring a different approach to p
+ rogramming on the JVM
+LOCATION:Buttermarkt 24\, 50667 Köln & online via Zoom
+URL:https://luma.com/java-meetup-cologne
+DESCRIPTION:Speaker: Felix Dorner\n\nTitel: Intro to Clojure: Exploring a d
+ ifferent approach to programming on the JVM\n\nAbstract: Felix Dorner is a
+  software developer from Düsseldorf who works mainly with Java and JVM te
+ chnologies. Like many of us\, he’s spent years in the world of classes\,
+  frameworks and mutable state\, and he’s got curious what happens when y
+ ou keep the platform but change the programming paradigm.\n\nThis talk is 
+ an introduction to Clojure\, a modern Lisp that runs on the JVM and gives 
+ you full access to the Java ecosystem you already know.\n\n- Let’s play 
+ with functional programming\n- … work with immutable data structures\n- 
+ … use the Clojure REPL\n\nLive-coding ahoy!\n\nHope to see you online or
+  onsite:\nONLINE: https://luma.com/ex1y15uu\nONSITE: https://luma.com/3onx
+ 9bov\n\nSubscribe to our Luma calendar: https://luma.com/java-meetup-colog
+ ne
+STATUS:CONFIRMED
+CLASS:PUBLIC
+DTSTAMP:20261216T143758Z
+LAST-MODIFIED:20261216T143758Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:jug-2027-01@jug-colonia.de
+DTSTART;TZID=Europe/Berlin:20270128T180000
+DTEND;TZID=Europe/Berlin:20270128T193000
+SUMMARY:JUG Colonia 2027/01
+LOCATION:Buttermarkt 24\, 50667 Köln & online via Zoom
+URL:https://luma.com/java-meetup-cologne
+DESCRIPTION:Speaker: TBD\n\nTitel: TBD\n\nAbstract: TBD\n\nHope to see you 
+ online or onsite!\n\nSubscribe to our Luma calendar: https://luma.com/java
+ -meetup-cologne
+STATUS:CONFIRMED
+CLASS:PUBLIC
+DTSTAMP:20261216T143758Z
+LAST-MODIFIED:20261216T143758Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:jug-2027-02@jug-colonia.de
+DTSTART;TZID=Europe/Berlin:20270429T180000
+DTEND;TZID=Europe/Berlin:20270429T193000
+SUMMARY:JUG Colonia 2027/02
+LOCATION:Buttermarkt 24\, 50667 Köln & online via Zoom
+URL:https://luma.com/java-meetup-cologne
+DESCRIPTION:Speaker: TBD\n\nTitel: TBD\n\nAbstract: TBD\n\nHope to see you 
+ online or onsite!\n\nSubscribe to our Luma calendar: https://luma.com/java
+ -meetup-cologne
+STATUS:CONFIRMED
+CLASS:PUBLIC
+DTSTAMP:20261216T143758Z
+LAST-MODIFIED:20261216T143758Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:jug-2027-03@jug-colonia.de
+DTSTART;TZID=Europe/Berlin:20270722T180000
+DTEND;TZID=Europe/Berlin:20270722T193000
+SUMMARY:JUG Colonia 2027/03
+LOCATION:Buttermarkt 24\, 50667 Köln & online via Zoom
+URL:https://luma.com/java-meetup-cologne
+DESCRIPTION:Speaker: TBD\n\nTitel: TBD\n\nAbstract: TBD\n\nHope to see you 
+ online or onsite!\n\nSubscribe to our Luma calendar: https://luma.com/java
+ -meetup-cologne
+STATUS:CONFIRMED
+CLASS:PUBLIC
+DTSTAMP:20261216T143758Z
+LAST-MODIFIED:20261216T143758Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:jug-2027-04@jug-colonia.de
+DTSTART;TZID=Europe/Berlin:20271028T180000
+DTEND;TZID=Europe/Berlin:20271028T193000
+SUMMARY:JUG Colonia 2027/04
+LOCATION:Buttermarkt 24\, 50667 Köln & online via Zoom
+URL:https://luma.com/java-meetup-cologne
+DESCRIPTION:Speaker: TBD\n\nTitel: TBD\n\nAbstract: TBD\n\nHope to see you 
+ online or onsite!\n\nSubscribe to our Luma calendar: https://luma.com/java
+ -meetup-cologne
+STATUS:CONFIRMED
+CLASS:PUBLIC
+DTSTAMP:20261216T143758Z
+LAST-MODIFIED:20261216T143758Z
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

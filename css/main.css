@@ -319,6 +319,31 @@ section {
     }
 }
 
+/* Calendar subscription */
+.calendar-link {
+    margin: var(--space-md) 0 0;
+
+    /* One click selects the whole URL for copying */
+    code {
+        font: inherit;
+        font-weight: 700;
+        overflow-wrap: anywhere;
+        user-select: all;
+    }
+
+    a {
+        color: var(--brand-java-blue-dark);
+
+        &:hover { color: var(--color-ink); }
+
+        &:focus-visible {
+            outline: var(--thickness-4) solid var(--brand-java-orange);
+            outline-offset: var(--space-xxs);
+            border-radius: var(--space-xxs);
+        }
+    }
+}
+
 /* Location & contact */
 .info-grid {
     display: grid;
